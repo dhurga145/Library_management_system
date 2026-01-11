@@ -1,2 +1,2 @@
 def register_student(name):
-    print("Student registered successfully")
+    print("Student registration completed successfully")
